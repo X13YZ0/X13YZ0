@@ -1,3 +1,5 @@
+![X13YZ0](assets/landscape.png)
+
 I build web applications with TypeScript, React, and Next.js. I also maintain a Thai language pack for [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 
 ### Selected work
